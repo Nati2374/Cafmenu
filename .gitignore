@@ -1,0 +1,16 @@
+# Maven build target outputs
+target/
+*.jar
+*.war
+*.ear
+
+# NetBeans private configurations
+nbproject/private/
+build/
+nbbuild/
+dist/
+nb-configuration.xml
+
+# OS generated files
+.DS_Store
+Thumbs.db
